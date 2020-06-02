@@ -47,9 +47,9 @@ loads the anatomical-align/ hyper-align dataset and gets the min,max,5%,95% numb
 * `hyperalign` **group_smoothness_test.py**: using AFNI/SUMA's SurfFWHM, calculates the smoothness in aa, ha, ws. This method is different from the group correlation test and thinking over it would be helpful.     
 * `hyperalign` hyperalignment.py                
 * `hyperalign` **hyperalignment_cvu.pbs**: wrapper script for submitting `all_ridge.py`        
-* isc.pbs: wrapper script for isc.py
+* `hyperalign` `isc` **isc.pbs**: wrapper script for isc.py
                           
-* isc.py: 
+* `hyperalign` `isc` **isc.py**: 
 > * input: 
 > > sam_data_dir = '/idata/DBIC/snastase/life' <br>
 > > data_dir = '/idata/DBIC/cara/life/ridge/models'<br>
@@ -57,18 +57,36 @@ loads the anatomical-align/ hyper-align dataset and gets the min,max,5%,95% numb
 > > hyperalignmed data: mvpa_dir, 'search_hyper_mappers_life_mask_nofsel_lh_leftout_{0}.hdf5'<br>
 > * output: 
 > > 1. mv.niml.write(os.path.join(data_dir, '{0}_isc_run{1}_vsmean.lh.niml.dset'.format(model, run)), lh) 
-> > 2. isc per runs are stacked and saved as : /idata/DBIC/cara/life/ridge/models/isc mv.niml.write(os.path.join(data_dir, 'isc/{0}_isc_vsmean.lh.niml.dset'.format(model)), np.mean(lh_avg_stack, axis=0)[None,:])                        
-* load_files.py                    
-* make_predictions.py              
+> > 2. isc per runs are stacked and saved as : /idata/DBIC/cara/life/ridge/models/isc mv.niml.write(os.path.join(data_dir, 'isc/{0}_isc_vsmean.lh.niml.dset'.format(model)), np.mean(lh_avg_stack, axis=0)[None,:])  
+                      
+* `annotate` **load_files.py **: NOTE - does not seem to be a complete script. load json w2v embeddings for each part (4 files), using json bc has vectors labeled with words
+> * input:
+> > json.load(open('/Users/caravanuden/Desktop/life/forward_encoding/old_codes/Part{0}_Raw_Data.json'.format(i)))                   
+* NOTSURE **make_predictions.py**
+> * input:
+> > does not exist: npy_dir = '/dartfs-hpc/scratch/cara/w2v/w2v_features', but is there something equivalent?
+motion = np.load('/ihome/cara/global_motion/motion_downsampled_complete.npy')              
 * narrative_actions.csv            
-* narrative_model.py              
-* narrative_nouns.csv              
-* niml                             
-* old_codes                        
-* partition_variance.py            
-* pca.py                           
-* plot_point_spread.py             
-* rdm_isc.py
+* narrative_model.py
+> * inputs: 
+> > related to this directory?  `/idata/DBIC/cara/narrative_models`  
+> > directory = os.path.join('/dartfs-hpc/scratch/cara/new_models/narrative', '{0}/run_{1}'.format(stimfile, fold_shifted), test_p, hemi) -> not quite the same, but `/idata/DBIC/cara/new_models/narrative/niml` is this 
+similar?           
+> * output: np.save(os.path.join(directory, 'weights.npy'), wt)
+* `annotate` narrative_nouns.csv: inputs utilized in what? SHOULD identify the code that calls this csv file in.                                  
+* `variance` partition_variance.py            
+* pca.py: incomplete. reads csv file:  l = pd.read_csv(os.path.join('/dartfs-hpc/scratch/cara/w2v/semantic_categories/', f)) Perhaps related to semantic category pca?                      
+* plot_point_spread.py: incomplete. 1 line of code that loads np.load('/ihome/fma/cara/point_spread_function_results.npz')            
+* rdm_isc.py: Probably incomplete? compare with isc.py. 
+> * input: 
+> > sam_data_dir = '/idata/DBIC/snastase/life' <br>
+> > suma_dir = '/idata/DBIC/snastase/life/SUMA'<br>
+> > mappers = mv.h5load(join(mvpa_dir, 'search_hyper_mappers_life_mask_nofsel_{0}_leftout_{1}.hdf5'.format(hemi, run)))<br>
+> > ds = mv.gifti_dataset(join(sam_data_dir, '{0}_task-life_acq-{1}vol_run-0{2}.{3}.tproject.gii'.format(participant, tr[run], run, hemi)))<br>
+> * output:
+> > mv.h5save('/idata/DBIC/cara/search_hyper_mappers_life_mask_nofsel_{0}_{1}_leftout_{1}_{2}.hdf5'.format(participant, hemi, left_out, sys.argv[1]), final)
+
+
 
 ***
 
