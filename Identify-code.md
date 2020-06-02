@@ -4,6 +4,11 @@
 * ridge regression
 * variance partition
 
+acronyms
+aa: between-subject anatomical alignment
+ha: between-subject hyperalignment
+ws: within-subject
+
 👏  If you've walked through a code, please use the following keywords 
 -- `hyperalign` `annotate` `ridge` `variance` --  in front of the code! 
 
