@@ -65,4 +65,4 @@
 * utils
 * visual_model.py
 * visuals.py
-* w2v.py
+* `annotate` w2v.py
