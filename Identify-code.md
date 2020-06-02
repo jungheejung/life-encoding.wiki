@@ -27,9 +27,10 @@
 * for_sam.py                       
 * forward.pbs                      
 * forward_map_corrs.py             
-* get_alphas.py                    
-* get_min_max.py                   
-* get_union_intersection.py        
+* get_alphas.py   
+----------------                 
+* `hyperalign` **get_min_max.py:** loads the anatomical-align/ hyper-align dataset and gets the min,max,5%,95% number. Q. what is this number? Hyperaligned beta coefficients?                   
+* `hyperalign` get_union_intersection.py: grabs the union of ws and anatomical alignment, grabs the intersection of ws and anatomical alignment. Q. the intersection/union of "vertices", correct?        
 * group_correlation_test.py        
 * group_smoothness_test.py         
 * `hyperalign` hyperalignment.py                
@@ -47,6 +48,7 @@
 * pca.py                           
 * plot_point_spread.py             
 * rdm_isc.py
+--------------
 * ridge_regression.py
 * save_for_suma.py
 * save_hyper_data.py
