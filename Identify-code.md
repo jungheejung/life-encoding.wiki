@@ -44,7 +44,8 @@
 loads the anatomical-align/ hyper-align dataset and gets the min,max,5%,95% number. Q. what is this number? Hyperaligned beta coefficients?                   
 * `hyperalign` **get_union_intersection.py**: grabs the union of ws and anatomical alignment, grabs the intersection of ws and anatomical alignment. Q. the intersection/union of "vertices", correct?        
 * `hyperalign` **group_correlation_test.py**: t-test between 1) average fisher z of ws and ha vs 2) average fisherz of ws and aa       
-* `hyperalign` **group_smoothness_test.py**: using AFNI/SUMA's SurfFWHM, calculates the smoothness in aa, ha, ws. This method is different from the group correlation test and thinking over it would be helpful.     
+* `hyperalign` **group_smoothness_test.py**: using AFNI/SUMA's SurfFWHM, calculates the smoothness in aa, ha, ws. This method is different from the group correlation test and thinking over it would be helpful.    
+> > *  one of the files created from this script `smoothness_ana.png` is currently in `/idata/DBIC/cara/models/niml`
 * `hyperalign` hyperalignment.py                
 * `hyperalign` **hyperalignment_cvu.pbs**: wrapper script for submitting `all_ridge.py`        
 * `hyperalign` `isc` **isc.pbs**: wrapper script for isc.py
