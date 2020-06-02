@@ -31,7 +31,7 @@
 ----------------                 
 * `hyperalign` **get_min_max.py:** loads the anatomical-align/ hyper-align dataset and gets the min,max,5%,95% number. Q. what is this number? Hyperaligned beta coefficients?                   
 * `hyperalign` get_union_intersection.py: grabs the union of ws and anatomical alignment, grabs the intersection of ws and anatomical alignment. Q. the intersection/union of "vertices", correct?        
-* group_correlation_test.py        
+* `hyperalign` group_correlation_test.py: t-test between 1) average fisher z of ws and ha vs 2) average fisherz of ws and aa       
 * group_smoothness_test.py         
 * `hyperalign` hyperalignment.py                
 * `hyperalign` hyperalignment_cvu.pbs           
