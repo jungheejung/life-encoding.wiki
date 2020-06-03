@@ -21,16 +21,16 @@
 * Dockerfile                       
 * README.md                        
 * `hyperalign` alignment_paired_t-test.py       
-* alphas.py                        
-* `hyperalign` ana.py                           
+* `ridge` alphas.py                        
+* `hyperalign`; `ridge` ana.py                           
 * `hyperalign` ana_correlation_analysis.py      
 * `hyperalign` anatomical_isc.py                
-* comp_top_ten_percent.py          
-* compare_model_fits.py            
+* `hyperalign` comp_top_ten_percent.py          
+* `hyperalign` compare_model_fits.py            
 * correlation_analysis.py          
-* cvu_rdm.pbs                      
-* docker_r21d_dependencies.sh      
-* `annotate` extract_features.py              
+* cvu_rdm.pbs - gives location of rdm_isc[life/forward_encoding/rdm_isc.py]                     
+* docker_r21d_dependencies.sh - installs dependencies for Res(2+1)D - OpenCV, ffmpeg, and Caffe2 based on FB VMZ installation guide in docker/terminal     
+* `annotate` extract_features.py - extracts semantic feature vectors from annotated movie i.e narration/music spectral, narration w2v, image labeling, saliency, motion-energy             
 * extract_global_motion.py         
 * extract_semantic_category_w2v.py 
 * famfaceangles                    
