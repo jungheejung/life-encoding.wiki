@@ -28,16 +28,16 @@
 * `hyperalign` comp_top_ten_percent.py          
 * `hyperalign` compare_model_fits.py            
 * correlation_analysis.py          
-* cvu_rdm.pbs - gives location of rdm_isc[life/forward_encoding/rdm_isc.py]                     
-* docker_r21d_dependencies.sh - installs dependencies for Res(2+1)D - OpenCV, ffmpeg, and Caffe2 based on FB VMZ installation guide in docker/terminal     
-* `annotate` extract_features.py - extracts semantic feature vectors from annotated movie i.e narration/music spectral, narration w2v, image labeling, saliency, motion-energy             
-* extract_global_motion.py         
-* extract_semantic_category_w2v.py 
+* cvu_rdm.pbs : gives location of rdm_isc[life/forward_encoding/rdm_isc.py]                     
+* docker_r21d_dependencies.sh : installs dependencies for Res(2+1)D - OpenCV, ffmpeg, and Caffe2 based on FB VMZ installation guide in docker/terminal     
+* `annotate` extract_features.py : extracts semantic feature vectors from annotated movie i.e narration/music spectral, narration w2v, image labeling, saliency, motion-energy             
+* `annotate` extract_global_motion.py         
+* `annotate` extract_semantic_category_w2v.py 
 * famfaceangles                    
 * for_sam.py                       
-* forward.pbs                      
-* forward_map_corrs.py             
-* get_alphas.py   
+* forward.pbs : setting up job for life/forward_encoding/forward_map_corrs.py                     
+* `hyperalign` forward_map_corrs.py             
+* `ridge` get_alphas.py : getting alpha value for single run of a participant for leftout hemisphere for one particular model   
 ----------------     
 ### Heejung's To Do            
 * `hyperalign` **get_min_max.py:** 
