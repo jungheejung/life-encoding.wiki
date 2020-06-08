@@ -19,3 +19,6 @@ conda activate NAME_OF_YOUR_ENV # heejung's env is "haxby_mvpc"
 ## Notes on ridge regression code
 Cara's ridge regression calls for codes in 'utils'
 must have that in any folder that you're running
+
+There are wrapper scripts outside of cara's "life code"
+`/ihome/cara/frontiers_18w`
