@@ -1,4 +1,21 @@
-loading python environment
+## setting python environment 
 
+```
+source /optnfs/common/miniconda3/etc/profile.d/conda.sh
+cd
+mkdir -p .conda/pkgs/cache .conda/envs
+ 
+conda create --name NAME_OF_YOUR_ENV python=2.7 anaconda   
+conda activate NAME_OF_YOUR_ENV
+conda install -c conda-forge pymvpa2 nilearn scikit-learn
+```
+
+## loading python environment
+```
+# check python env list
+conda activate NAME_OF_YOUR_ENV # heejung's env is "haxby_mvpc"
+```
+
+## Notes on ridge regression code
 Cara's ridge regression calls for codes in 'utils'
 must have that in any folder that you're running
