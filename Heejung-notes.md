@@ -16,6 +16,11 @@ conda install -c conda-forge pymvpa2 nilearn scikit-learn
 conda activate NAME_OF_YOUR_ENV # heejung's env is "haxby_mvpc"
 ```
 
+## interactive nodes
+```
+mksub -I -X -l nodes=2:ppn=8 -l walltime=3:00:00
+```
+
 ## Notes on ridge regression code
 Cara's ridge regression calls for codes in 'utils'
 must have that in any folder that you're running
