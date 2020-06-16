@@ -105,7 +105,8 @@ similar?
 * slh_combined.lh.niml.dset
 * slh_correlation_analysis.py
 * slh_corrs.lh.niml.dset
-* stats.py
+* stats.py: calculates the pair-wise correlation difference of the following models
+> * [['ws', 'aa'], ['ws', 'ha_common'], ['aa', 'ha_common'], ['aa', 'ha_testsubj'], ['ws', 'ha_testsubj'], ['ha_testsubj', 'ha_common']]
 * ts_corrs.py
 * utils
 * visual_model.py
