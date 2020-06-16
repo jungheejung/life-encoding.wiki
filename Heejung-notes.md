@@ -27,3 +27,9 @@ must have that in any folder that you're running
 
 There are wrapper scripts outside of cara's "life code"
 `/ihome/cara/frontiers_18w`
+
+## git annex & datalad
+https://git-annex.branchable.com/walkthrough/
+```git annex init
+git annex add .
+git commit -a -m added```
