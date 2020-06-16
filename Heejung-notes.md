@@ -30,6 +30,11 @@ There are wrapper scripts outside of cara's "life code"
 
 ## git annex & datalad
 https://git-annex.branchable.com/walkthrough/
-```git annex init
+https://docs.gitlab.com/ee/administration/git_annex.html
+```
+git annex init
 git annex add .
-git commit -a -m added```
+git commit -a -m added
+
+
+```
