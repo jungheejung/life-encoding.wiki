@@ -35,6 +35,9 @@ https://docs.gitlab.com/ee/administration/git_annex.html
 git annex init
 git annex add .
 git commit -a -m added
+```
 
-
+## local mount
+```
+sshfs -p 22 f0042x1@discovery7:/dartfs/rc/lab/D/DBIC/DBIC/f0042x1/life-encoding/ ~/Documents/projects_local/cluster_projects -oauto_cache,defer_permissions,negative_vncache,allow_other,volname=cluster_projects
 ```
