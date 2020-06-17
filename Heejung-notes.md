@@ -31,6 +31,7 @@ There are wrapper scripts outside of cara's "life code"
 ## git annex & datalad
 https://git-annex.branchable.com/walkthrough/
 https://docs.gitlab.com/ee/administration/git_annex.html
+https://git-annex.branchable.com/tips/Repositories_with_large_number_of_files/
 ```
 git annex init
 git annex add .
