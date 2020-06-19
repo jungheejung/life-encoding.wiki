@@ -7,7 +7,8 @@ mkdir -p .conda/pkgs/cache .conda/envs
  
 conda create --name NAME_OF_YOUR_ENV python=2.7 anaconda   
 conda activate NAME_OF_YOUR_ENV
-conda install -c conda-forge pymvpa2 nilearn scikit-learn
+conda install -c conda-forge pymvpa2 nilearn scikit-learn pip
+pip install git+https://github.com/gallantlab/tikreg.git
 ```
 
 ## loading python environment
