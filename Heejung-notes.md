@@ -1,3 +1,8 @@
+## ipython testing
+~/.conda/envs/haxby_mvpc/bin/ipython -> try running code
+from tikreg import models
+from tikreg import utils as tikutils
+
 ## setting python environment 
 
 ```
