@@ -11,8 +11,8 @@ else:
 ### loaded train_stim structure
 * train_stim has 3 numpy arrays (three runs)
 * `train_stim[0].shape = (338, 1200)`
-* 338 refers to ______________  
-* 1200 refers to ______________
+* 338 refers to `video timepoints per run (each run differs)` PLEASE confirm
+* 1200 refers to 300 annotation vectors stacked for 4 runs
 
 ## successfully ran: 
 ```
@@ -68,3 +68,7 @@ get_ws_data(test_p, fold_shifted, included, hemi):
 get_aa_data(test_p, fold_shifted, included, hemi):
 get_ha_common_data(test_p, mappers, fold_shifted, included, hemi):
 get_ha_testsubj_data(test_p, mappers, fold_shifted, included, hemi):
+
+# 3. update
+successful run with 
+visual model, "all annotations"
