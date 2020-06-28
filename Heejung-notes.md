@@ -52,3 +52,8 @@ git commit -a -m added
 ```
 sshfs -p 22 f0042x1@discovery7:/dartfs/rc/lab/D/DBIC/DBIC/f0042x1/life-encoding/ ~/Documents/projects_local/cluster_projects -oauto_cache,defer_permissions,negative_vncache,allow_other,volname=cluster_projects
 ```
+
+## questions
+not the same dimension, 
+the x train/test and y train/test
+cara's code: train is 3 list bumpy array (e.g. one list: (366, 1200))
