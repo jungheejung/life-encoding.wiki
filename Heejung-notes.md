@@ -1,3 +1,13 @@
+## submitting multiple variables for parallelization
+https://stackoverflow.com/questions/18925068/how-to-pass-parameters-from-qsub-to-bash-script
+```
+for SUB in ${subjects[*]}; do
+for RUN in {0..3}; do
+mksub -F "${SUB} ${RUN}" /PATH/TO/YOURCODE
+echo "Running ${SUB} ${RUN}"
+done
+done
+```
 ## ipython testing
 ~/.conda/envs/haxby_mvpc/bin/ipython -> try running code
 from tikreg import models
