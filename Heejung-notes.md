@@ -16,9 +16,9 @@ conda install -c conda-forge pymvpa2 nilearn scikit-learn pip
 pip install git+https://github.com/gallantlab/tikreg.git
 ```
 ## troubleshooting installing tikreg
-error: option --single-version-externally-managed not recognized
-pip install wheel --upgrade
- pip install git+https://github.com/gallantlab/tikreg.git
+* error: option --single-version-externally-managed not recognized
+* pip install wheel --upgrade
+* pip install git+https://github.com/gallantlab/tikreg.git
 
 ## loading python environment
 ```
