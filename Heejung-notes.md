@@ -1,3 +1,12 @@
+## identify un-run participants
+https://stackoverflow.com/questions/9157138/recursively-counting-files-in-a-linux-directory
+```
+for i in */ .*/ ; do 
+    echo -n $i": " ; 
+    (find "$i" -type f | wc -l) ; 
+done
+```
+
 ## submitting multiple variables for parallelization
 https://stackoverflow.com/questions/18925068/how-to-pass-parameters-from-qsub-to-bash-script
 ```
