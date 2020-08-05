@@ -1,3 +1,8 @@
+## opening niml dset
+A = mv.niml.read($FILE)
+A.samples[0] # actual values
+
+
 ## identify un-run participants
 https://stackoverflow.com/questions/9157138/recursively-counting-files-in-a-linux-directory
 ```
