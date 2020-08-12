@@ -52,7 +52,7 @@ conda activate NAME_OF_YOUR_ENV # heejung's env is "haxby_mvpc"
 
 ## interactive nodes
 ```
-mksub -I -X -l nodes=2:ppn=8 -l walltime=3:00:00
+mksub -I -l nodes=2:ppn=8 -l walltime=3:00:00
 ```
 
 ## Notes on ridge regression code
