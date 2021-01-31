@@ -13,6 +13,6 @@
 * use only one node
 * use all alpha
 * code: discovery. ridge_loro_onenode
-`BANDEDRIDGE01_SUBMIT_ONENODE.sh
+* [BANDEDRIDGE01_SUBMIT_ONENODE.sh](https://github.com/jungheejung/life-encoding/blob/master/scripts/s03_banded_cara-alpha_loro/BANDEDRIDGE01_SUBMIT_ONENODE.sh)
 * result dir: 
 
