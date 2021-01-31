@@ -112,3 +112,50 @@ similar?
 * visual_model.py
 * visuals.py
 * `annotate` w2v.py
+
+
+
+
+### 2. Semantic Features
+#### Scripts
+* word2vector
+#### Data
+* Behavior
+* Taxonomy
+* Scene
+
+### 3. Regularized Regression
+#### Scripts
+* Behavior
+* Taxonomy
+* Scene
+* Behavior & Taxonomy
+* Behavior & Scene
+* Taxonomy & Scene
+* Behavior & Taxonomy & Scene
+#### Data
+* Behavior
+* Taxonomy
+* Scene
+* Behavior & Taxonomy
+* Behavior & Scene
+* Taxonomy & Scene
+* Behavior & Taxonomy & Scene
+
+### 4. Variance Partition
+#### Scripts
+* Behavior
+* Taxonomy
+* Scene
+* Behavior & Taxonomy
+* Behavior & Scene
+* Taxonomy & Scene
+* Behavior & Taxonomy & Scene
+#### Data
+* Behavior
+* Taxonomy
+* Scene
+* Behavior & Taxonomy
+* Behavior & Scene
+* Taxonomy & Scene
+* Behavior & Taxonomy & Scene
